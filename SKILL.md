@@ -1,3 +1,8 @@
+---
+name: book-classifier-skill
+description: Use when classifying a nonfiction book into one primary type (six options) plus up to two auxiliary modules and writing a standardized classification result file. Activate when the user gives a book title, author, or content/summary/table of contents/key themes, e.g. 「帮我分类这本书」「这本书属于哪种类型」.
+---
+
 # Book Classifier Skill
 
 对非虚构书籍进行分类，确定主类型（六选一）和辅模块（最多两个），输出标准化分类结果文件。
